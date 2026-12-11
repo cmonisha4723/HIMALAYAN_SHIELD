@@ -1,0 +1,187 @@
+{
+  "benchmark": "HIMALAYAN SHIELD synthetic scenario assembly",
+  "measurement_scope": "Scenario generation, fusion, classification, tracking, and input health summary.",
+  "memory_note": "Peak Python allocations from tracemalloc for one additional run; excludes interpreter and native-library resident memory.",
+  "environment": {
+    "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+    "implementation": "CPython",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "dependencies": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "plotly": "7.2.0",
+      "streamlit": "1.65.0"
+    }
+  },
+  "results": [
+    {
+      "scenario_steps": 1,
+      "repeats": 7,
+      "seed": 4242,
+      "average_seconds": 0.0002227142852331911,
+      "minimum_seconds": 0.00014450005255639553,
+      "maximum_seconds": 0.00028499995823949575,
+      "peak_traced_memory_bytes": 7850,
+      "repeatable": true,
+      "timings_seconds": [
+        0.00028499995823949575,
+        0.000237800064496696,
+        0.0002169000217691064,
+        0.00023779994808137417,
+        0.00027630000840872526,
+        0.00016069994308054447,
+        0.00014450005255639553
+      ]
+    },
+    {
+      "scenario_steps": 10,
+      "repeats": 7,
+      "seed": 4242,
+      "average_seconds": 0.00244609998272998,
+      "minimum_seconds": 0.001503799925558269,
+      "maximum_seconds": 0.0029898000648245215,
+      "peak_traced_memory_bytes": 66249,
+      "repeatable": true,
+      "timings_seconds": [
+        0.001503799925558269,
+        0.0029898000648245215,
+        0.002744399942457676,
+        0.0025267000310122967,
+        0.0025570999132469296,
+        0.0024527000496163964,
+        0.0023481999523937702
+      ]
+    },
+    {
+      "scenario_steps": 50,
+      "repeats": 7,
+      "seed": 4242,
+      "average_seconds": 0.014399899984709918,
+      "minimum_seconds": 0.012206000043079257,
+      "maximum_seconds": 0.017326700035482645,
+      "peak_traced_memory_bytes": 649087,
+      "repeatable": true,
+      "timings_seconds": [
+        0.013871499919332564,
+        0.01522940001450479,
+        0.017326700035482645,
+        0.014137899968773127,
+        0.012206000043079257,
+        0.013443399919196963,
+        0.014584399992600083
+      ]
+    },
+    {
+      "scenario_steps": 100,
+      "repeats": 7,
+      "seed": 4242,
+      "average_seconds": 0.03565875713580421,
+      "minimum_seconds": 0.030283000087365508,
+      "maximum_seconds": 0.03946570004336536,
+      "peak_traced_memory_bytes": 1922189,
+      "repeatable": true,
+      "timings_seconds": [
+        0.03726329992059618,
+        0.03685889998450875,
+        0.030283000087365508,
+        0.03560819989070296,
+        0.03682660008780658,
+        0.033305599936284125,
+        0.03946570004336536
+      ]
+    },
+    {
+      "scenario_steps": 200,
+      "repeats": 7,
+      "seed": 4242,
+      "average_seconds": 0.09449531428981572,
+      "minimum_seconds": 0.08710090001113713,
+      "maximum_seconds": 0.12301730003673583,
+      "peak_traced_memory_bytes": 6268649,
+      "repeatable": true,
+      "timings_seconds": [
+        0.12301730003673583,
+        0.09458219993393868,
+        0.08934730000328273,
+        0.0885493999812752,
+        0.08933960006106645,
+        0.08953050000127405,
+        0.08710090001113713
+      ]
+    }
+  ],
+  "cprofile_largest_scenario_steps": 200,
+  "cprofile_top_cumulative_functions": [
+    {
+      "function": "data_service.py:10 (build_scenario)",
+      "calls": 1,
+      "primitive_calls": 1,
+      "total_seconds": 0.0008058000000000001,
+      "cumulative_seconds": 0.31161110000000003
+    },
+    {
+      "function": "tracking.py:26 (update)",
+      "calls": 200,
+      "primitive_calls": 200,
+      "total_seconds": 0.0024553,
+      "cumulative_seconds": 0.2603247
+    },
+    {
+      "function": "copy.py:128 (deepcopy)",
+      "calls": 146900,
+      "primitive_calls": 400,
+      "total_seconds": 0.1315176,
+      "cumulative_seconds": 0.24881330000000002
+    },
+    {
+      "function": "copy.py:227 (_deepcopy_dict)",
+      "calls": 20500,
+      "primitive_calls": 400,
+      "total_seconds": 0.0450561,
+      "cumulative_seconds": 0.2468631
+    },
+    {
+      "function": "tracking.py:17 (_snapshot)",
+      "calls": 200,
+      "primitive_calls": 200,
+      "total_seconds": 0.0005678,
+      "cumulative_seconds": 0.2438439
+    },
+    {
+      "function": "copy.py:201 (_deepcopy_list)",
+      "calls": 400,
+      "primitive_calls": 200,
+      "total_seconds": 0.0080067,
+      "cumulative_seconds": 0.2424878
+    },
+    {
+      "function": "observation.py:52 (validate_observation)",
+      "calls": 4000,
+      "primitive_calls": 4000,
+      "total_seconds": 0.021191500000000002,
+      "cumulative_seconds": 0.040169800000000006
+    },
+    {
+      "function": "~:0 (<method 'get' of 'dict' objects>)",
+      "calls": 325000,
+      "primitive_calls": 325000,
+      "total_seconds": 0.0262515,
+      "cumulative_seconds": 0.0262515
+    },
+    {
+      "function": "scenario.py:34 (generate_observations)",
+      "calls": 200,
+      "primitive_calls": 200,
+      "total_seconds": 0.0017796,
+      "cumulative_seconds": 0.0199561
+    },
+    {
+      "function": "~:0 (<built-in method builtins.id>)",
+      "calls": 189100,
+      "primitive_calls": 189100,
+      "total_seconds": 0.0144127,
+      "cumulative_seconds": 0.0144127
+    }
+  ]
+}

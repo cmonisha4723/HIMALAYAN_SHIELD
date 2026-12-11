@@ -1,0 +1,10 @@
+metric,category,count,frequency
+sensor_availability,radar,500,1.0
+sensor_availability,rf,500,1.0
+sensor_availability,eo_ir,500,1.0
+sensor_availability,acoustic,500,1.0
+classification_distribution,CONFLICTING_SENSOR_EVIDENCE,416,0.832
+classification_distribution,SIMULATED_ACTIVITY_INDICATION,84,0.168
+observation_count,all sensors,2000,
+missing_observation_count,all sensors,0,0.0
+track_continuity,consecutive radar steps,490,1.0

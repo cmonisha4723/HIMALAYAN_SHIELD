@@ -1,0 +1,61 @@
+{
+  "analysis": "Descriptive statistics from synthetic scenario runs",
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "steps_per_scenario": 50,
+  "scenario_count": 10,
+  "total_steps": 500,
+  "total_sensor_slots": 2000,
+  "observation_count": 2000,
+  "missing_observation_count": 0,
+  "missing_observation_frequency": 0.0,
+  "sensor_availability": {
+    "radar": {
+      "available_observations": 500,
+      "total_slots": 500,
+      "availability_rate": 1.0
+    },
+    "rf": {
+      "available_observations": 500,
+      "total_slots": 500,
+      "availability_rate": 1.0
+    },
+    "eo_ir": {
+      "available_observations": 500,
+      "total_slots": 500,
+      "availability_rate": 1.0
+    },
+    "acoustic": {
+      "available_observations": 500,
+      "total_slots": 500,
+      "availability_rate": 1.0
+    }
+  },
+  "classification_distribution": {
+    "CONFLICTING_SENSOR_EVIDENCE": {
+      "count": 416,
+      "frequency": 0.832
+    },
+    "SIMULATED_ACTIVITY_INDICATION": {
+      "count": 84,
+      "frequency": 0.168
+    }
+  },
+  "track_continuity": {
+    "track_count_max_in_one_scenario": 1,
+    "consecutive_step_pairs": 490,
+    "continuous_pairs": 490,
+    "continuity_rate": 1.0
+  },
+  "interpretation_limit": "These are outputs of the configured simulator, not real-world detection accuracy, threat probability, or probability of interception."
+}
